@@ -40,4 +40,4 @@ data/**
 !data/validation/
 !data/validation/**
 
-tokens.txt
+tokens
